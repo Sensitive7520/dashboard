@@ -1,0 +1,24 @@
+{
+ "name": "Mijn week",
+ "short_name": "Mijn week",
+ "lang": "nl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#120830",
+ "theme_color": "#1b0a3e",
+ "icons": [
+  {
+   "src": "icoon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icoon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
